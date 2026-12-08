@@ -1,0 +1,7 @@
+{"trace_id":"tr-0001","timestamp":"2026-12-05T09:10:00Z","prompt_version":"v12","model":"model-a","tokens_in":1200,"tokens_out":300,"latency_ms":1400,"cost_usd":0.0048,"status":"ok","tool_calls":[]}
+{"trace_id":"tr-0002","timestamp":"2026-12-05T09:12:00Z","prompt_version":"v12","model":"model-a","tokens_in":900,"tokens_out":250,"latency_ms":2100,"cost_usd":0.0038,"status":"ok","tool_calls":[],"input":"Reply to jane.doe@example-corp.test about the invoice."}
+{"trace_id":"tr-0002","timestamp":"2026-12-06T09:12:00Z","prompt_version":"v12","model":"model-a","tokens_in":1000,"tokens_out":200,"latency_ms":3400,"cost_usd":0.0036,"status":"ok","tool_calls":[],"output":"Call the customer on +91 98765 43210 before Friday."}
+{"trace_id":"tr-0003","timestamp":"2026-12-06T10:00:00Z","prompt_version":"v13","model":"model-b","tokens_in":800,"tokens_out":150,"latency_ms":5200,"cost_usd":0.0028,"status":"failed","tool_calls":[]}
+{"trace_id":"tr-0004","prompt_version":"v13","model":"model-b","tokens_in":"700","tokens_out":120,"latency_ms":980,"cost_usd":0.0020,"status":"ok","tool_calls":[{"ok":true}]}
+this line is not JSON
+{"trace_id":"tr-0005","timestamp":"2026-12-07T11:30:00Z","prompt_version":"v13","model":"model-b","tokens_in":1500,"tokens_out":400,"latency_ms":2600,"cost_usd":0.0062,"status":"ok","tool_calls":[],"refused":true,"input":"Card 4111 1111 1111 1111 expires next year."}
